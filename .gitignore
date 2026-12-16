@@ -6,3 +6,13 @@ data/
 *.parquet
 *.tsv
 *.tsv.gz
+.venv/
+.pytest_cache/
+.ruff_cache/
+data/
+models/
+mlflow.db
+mlruns/
+*.parquet
+*.tsv
+*.tsv.gz
