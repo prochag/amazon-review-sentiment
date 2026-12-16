@@ -1,0 +1,13 @@
+Model: sgd_hashing
+Test reviews: 41,025
+Macro-F1: 0.7477
+
+              precision    recall  f1-score   support
+
+    negative     0.7676    0.8066    0.7866      5408
+     neutral     0.5375    0.4823    0.5084      3734
+    positive     0.9466    0.9498    0.9482     31883
+
+    accuracy                         0.8884     41025
+   macro avg     0.7505    0.7463    0.7477     41025
+weighted avg     0.8858    0.8884    0.8869     41025

@@ -1,0 +1,13 @@
+Model: logistic_regression
+Test reviews: 41,025
+Macro-F1: 0.7321
+
+              precision    recall  f1-score   support
+
+    negative     0.7391    0.8034    0.7699      5408
+     neutral     0.4025    0.6470    0.4963      3734
+    positive     0.9739    0.8902    0.9302     31883
+
+    accuracy                         0.8566     41025
+   macro avg     0.7052    0.7802    0.7321     41025
+weighted avg     0.8909    0.8566    0.8696     41025

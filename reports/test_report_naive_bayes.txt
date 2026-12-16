@@ -1,0 +1,13 @@
+Model: naive_bayes
+Test reviews: 41,025
+Macro-F1: 0.6802
+
+              precision    recall  f1-score   support
+
+    negative     0.7923    0.7003    0.7434      5408
+     neutral     0.6010    0.2590    0.3620      3734
+    positive     0.8979    0.9755    0.9351     31883
+
+    accuracy                         0.8740     41025
+   macro avg     0.7637    0.6449    0.6802     41025
+weighted avg     0.8570    0.8740    0.8577     41025

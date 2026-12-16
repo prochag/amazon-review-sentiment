@@ -1,0 +1,13 @@
+Model: lightgbm
+Test reviews: 41,025
+Macro-F1: 0.6847
+
+              precision    recall  f1-score   support
+
+    negative     0.6409    0.7655    0.6977      5408
+     neutral     0.3713    0.5581    0.4460      3734
+    positive     0.9566    0.8687    0.9105     31883
+
+    accuracy                         0.8268     41025
+   macro avg     0.6563    0.7308    0.6847     41025
+weighted avg     0.8617    0.8268    0.8402     41025

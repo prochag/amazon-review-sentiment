@@ -1,0 +1,13 @@
+Model: dummy
+Test reviews: 41,025
+Macro-F1: 0.2915
+
+              precision    recall  f1-score   support
+
+    negative     0.0000    0.0000    0.0000      5408
+     neutral     0.0000    0.0000    0.0000      3734
+    positive     0.7772    1.0000    0.8746     31883
+
+    accuracy                         0.7772     41025
+   macro avg     0.2591    0.3333    0.2915     41025
+weighted avg     0.6040    0.7772    0.6797     41025
