@@ -4,6 +4,8 @@ End-to-end data science and ML engineering project: large-scale analysis of the 
 Reviews dataset on AWS and 3-class sentiment classification (negative / neutral / positive) from
 review text. Built on AWS Academy Learner Lab with S3, Athena and a SageMaker notebook instance.
 
+**Final report:** [`GR5293_MLE_Final_Project_Report.pdf`](GR5293_MLE_Final_Project_Report.pdf)
+
 **Product categories:** Apparel, Video_DVD, Video_Games, Watches - **13,722,342 reviews** (~7.3 GB of raw TSV).
 
 ## Results (test set, 41,025 reviews)
@@ -40,6 +42,7 @@ Kaggle TSV files ──> S3 (final/tsv/) ──> Athena: reviews.raw_tsv
 ## Repository structure
 
 ```
+STAT5293G_FinalReport_Rocha_Gomez.pdf   final report (PDF)
 configs/config.yaml            hyperparameters and paths
 sql/01_create_tables.sql       Athena DDL: database, raw TSV table, Parquet table
 sql/02_create_sample.sql       hash sample, labels and customer-based splits
